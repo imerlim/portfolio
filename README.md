@@ -59,8 +59,8 @@ public/storage/
     ├── calculadora-juros-compostos.png
     ├── calculadora-margem.png
     ├── dms.png
+    ├── gestao-bar-eventos.jpeg
     ├── jogo-memoria.jpeg
-    ├── maktub.jpeg
     └── portfolio.jpeg
 ```
 
