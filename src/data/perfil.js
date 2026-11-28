@@ -102,9 +102,28 @@ export const atuacao = {
 // Prints dos projetos ficam em public/storage/projetos/
 const imgProjeto = file => `${import.meta.env.BASE_URL}storage/projetos/${file}`;
 
-// Só portfolio-vue3 e desafio-btg-v2 exibem link de repositório; os demais (inclusive o Maktub,
-// que será comercializado) mostram apenas descrição e print.
+// Só portfolio-vue3 e desafio-btg-v2 exibem link de repositório; os demais (inclusive o sistema
+// de gestão de bar e eventos, que será comercializado) mostram apenas descrição e print.
 export const projetos = [
+    {
+        nome: 'Controle Financeiro — Gestão Pessoal',
+        descricao: 'Aplicação web de controle financeiro pessoal construída com Laravel 13, Inertia.js, Vue 3, TypeScript e Tailwind CSS. Centraliza receitas, despesas fixas e variáveis, faturas de cartões de crédito com edição em grade e parcelamento, agenda de lembretes, dashboard com gráficos próprios, visão anual com metas de investimento, exportação em CSV e importação de planilhas .xlsx.',
+        tags: ['Laravel 13', 'Inertia.js', 'Vue 3', 'TypeScript', 'Tailwind CSS'],
+        imagem: imgProjeto('controle-financeiro.png'),
+    },
+    {
+        nome: 'Simulador Comprar ou Alugar',
+        descricao: 'Aplicação web interativa que compara, mês a mês, o patrimônio entre financiar um imóvel (SAC ou Price) e morar de aluguel investindo a diferença. Desenvolvida em Vue 3, TypeScript e Tailwind CSS, roda 100% no navegador com gráficos em SVG nativo, múltiplos cenários, cálculo de pontos de equilíbrio e exportação para CSV.',
+        tags: ['Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS'],
+        demo: 'https://imerlim.github.io/simulador-comprar-ou-alugar/',
+        imagem: imgProjeto('simulador-comprar-ou-alugar.jpg'),
+    },
+    {
+        nome: 'Open Bar — Site Institucional',
+        descricao: 'Site institucional em Vue 3, TypeScript e Tailwind CSS v4 para empresa de open bar e coquetelaria premium para eventos. Conta com galeria filtrável com lightbox, calculadora interativa de drinks e bartenders, formulários validados de orçamento e contato com envio via WhatsApp e e-mail, suporte bilíngue (pt-BR/en), tema claro/escuro e animações suaves com GSAP e Lenis.',
+        tags: ['Vue 3', 'TypeScript', 'Tailwind CSS', 'GSAP'],
+        imagem: imgProjeto('open-bar.jpg'),
+    },
     {
         nome: 'Portfólio (este site)',
         descricao: 'Vue 3 + Vite + Tailwind CSS 4, com modo claro/escuro, animações em GSAP e anime.js, carrossel 3D em cubo com Swiper e espiral em Three.js.',
@@ -141,10 +160,10 @@ export const projetos = [
         imagem: imgProjeto('api-financeira.jpeg'),
     },
     {
-        nome: 'Maktub — Gestão de Bar & Eventos',
-        descricao: 'Painel para bar e eventos com Laravel 12, Inertia.js e Vue 3: eventos, custos e despesas fixas consolidados em um dashboard. Projeto em desenvolvimento, com módulos de insumos, drinks e financeiro a caminho.',
+        nome: 'Gestão de Bar & Eventos',
+        descricao: 'Painel de gestão desenvolvido para operações de bar e eventos, reunindo precificação de drinks por ficha técnica, controle de insumos, rateio de custos em dias com múltiplos eventos e indicadores financeiros consolidados para tomada de decisão.',
         tags: ['Laravel 12', 'Inertia.js', 'Vue 3', 'Tailwind CSS'],
-        imagem: imgProjeto('maktub.jpeg'),
+        imagem: imgProjeto('gestao-bar-eventos.jpeg'),
     },
     {
         nome: 'Sistema de Gerenciamento de Documentos (DMS)',

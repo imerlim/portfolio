@@ -93,6 +93,25 @@ const imgProjeto = file => `${import.meta.env.BASE_URL}storage/projetos/${file}`
 
 export const projetos = [
     {
+        nome: 'Personal Finance Control',
+        descricao: 'Personal finance web application built with Laravel 13, Inertia.js, Vue 3, TypeScript and Tailwind CSS. Centralizes income, fixed and variable expenses, credit card statements with grid editing and installments, reminder schedule, dashboard with custom charts, annual view with investment goals, CSV export and .xlsx spreadsheet import.',
+        tags: ['Laravel 13', 'Inertia.js', 'Vue 3', 'TypeScript', 'Tailwind CSS'],
+        imagem: imgProjeto('controle-financeiro.png'),
+    },
+    {
+        nome: 'Buy vs. Rent Simulator',
+        descricao: 'Interactive web application that compares, month by month, net worth between financing a property (SAC or Price) and renting while investing the difference. Built with Vue 3, TypeScript and Tailwind CSS, it runs 100% in the browser with native SVG charts, multiple scenarios, break-even calculation and CSV export.',
+        tags: ['Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS'],
+        demo: 'https://imerlim.github.io/simulador-comprar-ou-alugar/',
+        imagem: imgProjeto('simulador-comprar-ou-alugar.jpg'),
+    },
+    {
+        nome: 'Open Bar — Institutional Website',
+        descricao: 'Institutional website built with Vue 3, TypeScript and Tailwind CSS v4 for an open bar and premium event bartending company. Features a filterable gallery with lightbox, interactive drinks and bartenders calculator, validated quote and contact forms integrated with WhatsApp and email, bilingual support (pt-BR/en), light/dark theme and smooth animations with GSAP and Lenis.',
+        tags: ['Vue 3', 'TypeScript', 'Tailwind CSS', 'GSAP'],
+        imagem: imgProjeto('open-bar.jpg'),
+    },
+    {
         nome: 'Portfolio (this site)',
         descricao: 'Vue 3 + Vite + Tailwind CSS 4, with light/dark mode, GSAP and anime.js animations, a 3D cube carousel with Swiper and a Three.js spiral.',
         tags: ['Vue 3', 'Vite', 'Tailwind CSS', 'Three.js'],
@@ -128,10 +147,10 @@ export const projetos = [
         imagem: imgProjeto('api-financeira.jpeg'),
     },
     {
-        nome: 'Maktub — Bar & Events Management',
-        descricao: 'Dashboard for a bar and events business built with Laravel 12, Inertia.js and Vue 3: events, costs and fixed expenses consolidated in one view. Project under development, with supplies, drinks and finance modules on the way.',
+        nome: 'Bar & Events Management',
+        descricao: 'Management dashboard built for bar and events operations, bringing together recipe-based drink pricing, supplies control, cost allocation on days with multiple events and consolidated financial indicators for decision-making.',
         tags: ['Laravel 12', 'Inertia.js', 'Vue 3', 'Tailwind CSS'],
-        imagem: imgProjeto('maktub.jpeg'),
+        imagem: imgProjeto('gestao-bar-eventos.jpeg'),
     },
     {
         nome: 'Document Management System (DMS)',
