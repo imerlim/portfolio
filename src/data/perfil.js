@@ -107,34 +107,34 @@ const imgProjeto = file => `${import.meta.env.BASE_URL}storage/projetos/${file}`
 export const projetos = [
     {
         nome: 'Controle Financeiro — Gestão Pessoal',
-        descricao: 'Aplicação web de controle financeiro pessoal construída com Laravel 13, Inertia.js, Vue 3, TypeScript e Tailwind CSS. Centraliza receitas, despesas fixas e variáveis, faturas de cartões de crédito com edição em grade e parcelamento, agenda de lembretes, dashboard com gráficos próprios, visão anual com metas de investimento, exportação em CSV e importação de planilhas .xlsx.',
+        descricao: 'Aplicação web de controle financeiro pessoal. Centraliza receitas, despesas fixas e variáveis, faturas de cartões de crédito com edição em grade e parcelamento, agenda de lembretes, dashboard com gráficos próprios, visão anual com metas de investimento, exportação em CSV e importação de planilhas .xlsx.',
         tags: ['Laravel 13', 'Inertia.js', 'Vue 3', 'TypeScript', 'Tailwind CSS'],
         imagem: imgProjeto('controle-financeiro.png'),
     },
     {
         nome: 'Simulador Comprar ou Alugar',
-        descricao: 'Aplicação web interativa que compara, mês a mês, o patrimônio entre financiar um imóvel (SAC ou Price) e morar de aluguel investindo a diferença. Desenvolvida em Vue 3, TypeScript e Tailwind CSS, roda 100% no navegador com gráficos em SVG nativo, múltiplos cenários, cálculo de pontos de equilíbrio e exportação para CSV.',
+        descricao: 'Aplicação web interativa que compara, mês a mês, o patrimônio entre financiar um imóvel (SAC ou Price) e morar de aluguel investindo a diferença. Roda 100% no navegador, com gráficos nativos, múltiplos cenários, cálculo de pontos de equilíbrio e exportação para CSV.',
         tags: ['Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS'],
         demo: 'https://imerlim.github.io/simulador-comprar-ou-alugar/',
         imagem: imgProjeto('simulador-comprar-ou-alugar.jpg'),
     },
     {
         nome: 'Open Bar — Site Institucional',
-        descricao: 'Site institucional em Vue 3, TypeScript e Tailwind CSS v4 para empresa de open bar e coquetelaria premium para eventos. Conta com galeria filtrável com lightbox, calculadora interativa de drinks e bartenders, formulários validados de orçamento e contato com envio via WhatsApp e e-mail, suporte bilíngue (pt-BR/en), tema claro/escuro e animações suaves com GSAP e Lenis.',
+        descricao: 'Site institucional para empresa de open bar e coquetelaria premium para eventos. Conta com galeria filtrável com lightbox, calculadora interativa de drinks e bartenders, formulários validados de orçamento e contato com envio via WhatsApp e e-mail, suporte bilíngue (pt-BR/en), tema claro/escuro e animações suaves.',
         tags: ['Vue 3', 'TypeScript', 'Tailwind CSS', 'GSAP'],
         imagem: imgProjeto('open-bar.jpg'),
     },
     {
         nome: 'Portfólio (este site)',
-        descricao: 'Vue 3 + Vite + Tailwind CSS 4, com modo claro/escuro, animações em GSAP e anime.js, carrossel 3D em cubo com Swiper e espiral em Three.js.',
-        tags: ['Vue 3', 'Vite', 'Tailwind CSS', 'Three.js'],
+        descricao: 'Portfólio pessoal com modo claro/escuro, animações, carrossel 3D em cubo e malha de ondas 3D animada.',
+        tags: ['Vue 3', 'Vite', 'Tailwind CSS', 'GSAP', 'anime.js', 'Swiper', 'Three.js'],
         repo: 'https://github.com/imerlim/portfolio-vue3',
         imagem: imgProjeto('portfolio.jpeg'),
     },
     {
         nome: 'Jogo da Memória — Desafio BTG v2',
-        descricao: 'Vue 3 (Composition API) e TypeScript, com arquitetura modular e persistência em LocalStorage.',
-        tags: ['Vue 3', 'TypeScript'],
+        descricao: 'Jogo da memória com arquitetura modular e persistência local do progresso.',
+        tags: ['Vue 3', 'Composition API', 'TypeScript', 'LocalStorage'],
         repo: 'https://github.com/imerlim/desafio-btg-v2',
         demo: 'https://desafio-btg-v2.vercel.app',
         imagem: imgProjeto('jogo-memoria.jpeg'),
@@ -167,8 +167,8 @@ export const projetos = [
     },
     {
         nome: 'Sistema de Gerenciamento de Documentos (DMS)',
-        descricao: 'Gestão segura de arquivos no AWS S3, com controle de acesso, metadados e URLs temporárias para compartilhamento.',
-        tags: ['Laravel', 'AWS S3'],
+        descricao: 'Sistema de gestão eletrônica de documentos com upload drag-and-drop para bucket privado na nuvem. Cada usuário acessa apenas os próprios arquivos, e a visualização é feita por links temporários assinados (15 min). Inclui controle de cota de uploads por usuário, exclusão sincronizada entre storage e banco e arquitetura pronta para extração de texto (OCR) com IA.',
+        tags: ['Laravel 12', 'AWS S3', 'Inertia.js', 'Vue 3', 'Tailwind CSS'],
         imagem: imgProjeto('dms.png'),
     },
 ];
