@@ -94,34 +94,34 @@ const imgProjeto = file => `${import.meta.env.BASE_URL}storage/projetos/${file}`
 export const projetos = [
     {
         nome: 'Personal Finance Control',
-        descricao: 'Personal finance web application built with Laravel 13, Inertia.js, Vue 3, TypeScript and Tailwind CSS. Centralizes income, fixed and variable expenses, credit card statements with grid editing and installments, reminder schedule, dashboard with custom charts, annual view with investment goals, CSV export and .xlsx spreadsheet import.',
+        descricao: 'Personal finance web application. Centralizes income, fixed and variable expenses, credit card statements with grid editing and installments, reminder schedule, dashboard with custom charts, annual view with investment goals, CSV export and .xlsx spreadsheet import.',
         tags: ['Laravel 13', 'Inertia.js', 'Vue 3', 'TypeScript', 'Tailwind CSS'],
         imagem: imgProjeto('controle-financeiro.png'),
     },
     {
         nome: 'Buy vs. Rent Simulator',
-        descricao: 'Interactive web application that compares, month by month, net worth between financing a property (SAC or Price) and renting while investing the difference. Built with Vue 3, TypeScript and Tailwind CSS, it runs 100% in the browser with native SVG charts, multiple scenarios, break-even calculation and CSV export.',
+        descricao: 'Interactive web application that compares, month by month, net worth between financing a property (SAC or Price) and renting while investing the difference. It runs 100% in the browser, with native charts, multiple scenarios, break-even calculation and CSV export.',
         tags: ['Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS'],
         demo: 'https://imerlim.github.io/simulador-comprar-ou-alugar/',
         imagem: imgProjeto('simulador-comprar-ou-alugar.jpg'),
     },
     {
         nome: 'Open Bar — Institutional Website',
-        descricao: 'Institutional website built with Vue 3, TypeScript and Tailwind CSS v4 for an open bar and premium event bartending company. Features a filterable gallery with lightbox, interactive drinks and bartenders calculator, validated quote and contact forms integrated with WhatsApp and email, bilingual support (pt-BR/en), light/dark theme and smooth animations with GSAP and Lenis.',
+        descricao: 'Institutional website for an open bar and premium event bartending company. Features a filterable gallery with lightbox, interactive drinks and bartenders calculator, validated quote and contact forms integrated with WhatsApp and email, bilingual support (pt-BR/en), light/dark theme and smooth animations.',
         tags: ['Vue 3', 'TypeScript', 'Tailwind CSS', 'GSAP'],
         imagem: imgProjeto('open-bar.jpg'),
     },
     {
         nome: 'Portfolio (this site)',
-        descricao: 'Vue 3 + Vite + Tailwind CSS 4, with light/dark mode, GSAP and anime.js animations, a 3D cube carousel with Swiper and a Three.js spiral.',
-        tags: ['Vue 3', 'Vite', 'Tailwind CSS', 'Three.js'],
+        descricao: 'Personal portfolio with light/dark mode, animations, a 3D cube carousel and an animated 3D wave mesh.',
+        tags: ['Vue 3', 'Vite', 'Tailwind CSS', 'GSAP', 'anime.js', 'Swiper', 'Three.js'],
         repo: 'https://github.com/imerlim/portfolio-vue3',
         imagem: imgProjeto('portfolio.jpeg'),
     },
     {
         nome: 'Memory Game — BTG Challenge v2',
-        descricao: 'Vue 3 (Composition API) and TypeScript, with modular architecture and LocalStorage persistence.',
-        tags: ['Vue 3', 'TypeScript'],
+        descricao: 'Memory game with modular architecture and local progress persistence.',
+        tags: ['Vue 3', 'Composition API', 'TypeScript', 'LocalStorage'],
         repo: 'https://github.com/imerlim/desafio-btg-v2',
         demo: 'https://desafio-btg-v2.vercel.app',
         imagem: imgProjeto('jogo-memoria.jpeg'),
@@ -154,8 +154,8 @@ export const projetos = [
     },
     {
         nome: 'Document Management System (DMS)',
-        descricao: 'Secure file management on AWS S3, with access control, metadata and temporary URLs for sharing.',
-        tags: ['Laravel', 'AWS S3'],
+        descricao: 'Electronic document management system with drag-and-drop uploads to a private cloud bucket. Each user can only access their own files, and viewing is done through temporary signed links (15 min). Includes per-user upload quotas, synchronized deletion between storage and database, and an architecture ready for AI-powered text extraction (OCR).',
+        tags: ['Laravel 12', 'AWS S3', 'Inertia.js', 'Vue 3', 'Tailwind CSS'],
         imagem: imgProjeto('dms.png'),
     },
 ];
