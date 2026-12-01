@@ -3,9 +3,9 @@ import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 import { fileURLToPath, URL } from 'node:url'
 
-// GitHub Pages: publicado em /portfolio-vue3/ (VITE_BASE sobrescreve, se definido).
+// GitHub Pages: publicado em /portfolio/ (VITE_BASE sobrescreve, se definido).
 export default defineConfig({
-  base: process.env.VITE_BASE || '/portfolio-vue3/',
+  base: process.env.VITE_BASE || '/portfolio/',
   plugins: [vue(), tailwindcss()],
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
