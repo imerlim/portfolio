@@ -28,6 +28,8 @@ export const ui = {
         ferramentasMenu: [
             { name: 'Calculadora de Margem de Lucro', description: 'Calcula a margem de lucro de produtos' },
             { name: 'Calculadora de Juros Compostos', description: 'Planeje sua aposentadoria com investimentos' },
+            { name: 'Simulador Comprar ou Alugar', description: 'Compare financiar um imóvel ou alugar investindo a diferença' },
+            { name: 'À Vista ou Parcelado', description: 'Compare juros das parcelas com rendimento e cashback' },
         ],
         home: {
             fotoAria: 'Foto de Igor Merlim',
@@ -74,6 +76,7 @@ export const ui = {
             ferramentasSub: 'Calculadoras financeiras 100% client-side, rápidas e sem backend.',
             clientSideBadge: '100% no navegador',
             abrir: 'Abrir →',
+            abrirExterno: 'Abrir',
             contato: 'Contato',
             contatoSub: 'Aberto a projetos, integrações ERP/SaaS e oportunidades.',
             copiarEmail: 'Copiar e-mail',
@@ -194,6 +197,8 @@ export const ui = {
         ferramentasMenu: [
             { name: 'Profit Margin Calculator', description: 'Calculates the profit margin of products' },
             { name: 'Compound Interest Calculator', description: 'Plan your retirement with investments' },
+            { name: 'Buy vs. Rent Simulator', description: 'Compare buying a home vs. renting and investing the difference' },
+            { name: 'Cash vs. Installments', description: 'Compare installment interest against investment return and cashback' },
         ],
         home: {
             fotoAria: 'Photo of Igor Merlim',
@@ -240,6 +245,7 @@ export const ui = {
             ferramentasSub: '100% client-side financial calculators, fast and with no backend.',
             clientSideBadge: '100% client-side',
             abrir: 'Open →',
+            abrirExterno: 'Open',
             contato: 'Contact',
             contatoSub: 'Open to projects, ERP/SaaS integrations and opportunities.',
             copiarEmail: 'Copy email',

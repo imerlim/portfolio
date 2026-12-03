@@ -1,6 +1,7 @@
 <script setup>
 import { computed } from 'vue';
-import { ArrowUpIcon } from '@heroicons/vue/24/outline';
+import { RouterLink } from 'vue-router';
+import { ArrowTopRightOnSquareIcon, ArrowUpIcon } from '@heroicons/vue/24/outline';
 import { ui } from '@/data/ui';
 import { useIdioma } from '@/composables/useIdioma';
 import { useScrollToSection } from '@/composables/useScrollToSection';
@@ -14,7 +15,12 @@ const nav = computed(() => porIdioma(ui).nav);
 const ferramentasMenu = computed(() => porIdioma(ui).ferramentasMenu);
 
 const secoes = ['inicio', 'sobre', 'stack', 'experiencia', 'projetos', 'contato'];
-const ferramentasRotas = ['/calculadora-margem', '/calculadora-juros-compostos'];
+const ferramentasLinks = [
+    { to: '/calculadora-margem' },
+    { to: '/calculadora-juros-compostos' },
+    { href: 'https://imerlim.github.io/simulador-comprar-ou-alugar/' },
+    { href: 'https://imerlim.github.io/avista-ou-parcelado/' },
+];
 const anoAtual = new Date().getFullYear();
 </script>
 
@@ -58,13 +64,22 @@ const anoAtual = new Date().getFullYear();
                             {{ t.ferramentas }}
                         </h2>
                         <ul class="mt-3 space-y-2 text-sm">
-                            <li v-for="(rota, index) in ferramentasRotas" :key="rota">
-                                <RouterLink
-                                    :to="rota"
-                                    class="text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] rounded"
+                            <li v-for="(link, index) in ferramentasLinks" :key="link.to || link.href">
+                                <component
+                                    :is="link.href ? 'a' : RouterLink"
+                                    :to="link.href ? undefined : link.to"
+                                    :href="link.href || undefined"
+                                    :target="link.href ? '_blank' : undefined"
+                                    :rel="link.href ? 'noopener noreferrer' : undefined"
+                                    class="inline-flex items-center gap-1 text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent)] rounded"
                                 >
-                                    {{ ferramentasMenu[index]?.name }}
-                                </RouterLink>
+                                    <span>{{ ferramentasMenu[index]?.name }}</span>
+                                    <ArrowTopRightOnSquareIcon
+                                        v-if="link.href"
+                                        class="size-3.5 shrink-0 opacity-70"
+                                        aria-hidden="true"
+                                    />
+                                </component>
                             </li>
                         </ul>
                     </div>

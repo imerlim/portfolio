@@ -1,6 +1,6 @@
 <script setup>
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
-import { useRoute } from 'vue-router';
+import { RouterLink, useRoute } from 'vue-router';
 import {
     Dialog,
     DialogPanel,
@@ -12,7 +12,15 @@ import {
     PopoverGroup,
     PopoverPanel,
 } from '@headlessui/vue';
-import { Bars3Icon, PresentationChartLineIcon, CalculatorIcon, XMarkIcon } from '@heroicons/vue/24/outline';
+import {
+    ArrowTopRightOnSquareIcon,
+    Bars3Icon,
+    CalculatorIcon,
+    HomeModernIcon,
+    PresentationChartLineIcon,
+    ScaleIcon,
+    XMarkIcon,
+} from '@heroicons/vue/24/outline';
 import { ChevronDownIcon } from '@heroicons/vue/20/solid';
 import ThemeSwitcher from '@/components/ThemeSwitcher.vue';
 import GlobalMsg from '@/components/GlobalMsg.vue';
@@ -88,6 +96,8 @@ const irPara = id => rolarPara(id, () => {
 const rotasFerramentas = [
     { to: '/calculadora-margem', icon: CalculatorIcon },
     { to: '/calculadora-juros-compostos', icon: PresentationChartLineIcon },
+    { href: 'https://imerlim.github.io/simulador-comprar-ou-alugar/', icon: HomeModernIcon },
+    { href: 'https://imerlim.github.io/avista-ou-parcelado/', icon: ScaleIcon },
 ];
 const ferramentas = computed(() => rotasFerramentas.map((r, i) => ({ ...r, ...porIdioma(ui).ferramentasMenu[i] })));
 </script>
@@ -171,7 +181,7 @@ const ferramentas = computed(() => rotasFerramentas.map((r, i) => ({ ...r, ...po
                                 <div class="p-3">
                                     <div
                                         v-for="item in ferramentas"
-                                        :key="item.to"
+                                        :key="item.to || item.href"
                                         class="group relative flex items-center gap-x-4 rounded-xl p-3 text-sm transition-colors hover:bg-[var(--bg-subtle)]"
                                     >
                                         <div
@@ -180,7 +190,7 @@ const ferramentas = computed(() => rotasFerramentas.map((r, i) => ({ ...r, ...po
                                             <component
                                                 :is="item.icon"
                                                 :class="[
-                                                    route.path === item.to
+                                                    item.to && route.path === item.to
                                                         ? 'text-[var(--accent)]'
                                                         : 'text-[var(--text-secondary)] group-hover:text-[var(--accent)]',
                                                     'size-5 transition-colors',
@@ -189,17 +199,26 @@ const ferramentas = computed(() => rotasFerramentas.map((r, i) => ({ ...r, ...po
                                             />
                                         </div>
                                         <div class="flex-auto">
-                                            <RouterLink
-                                                :to="item.to"
+                                            <component
+                                                :is="item.href ? 'a' : RouterLink"
+                                                :to="item.href ? undefined : item.to"
+                                                :href="item.href || undefined"
+                                                :target="item.href ? '_blank' : undefined"
+                                                :rel="item.href ? 'noopener noreferrer' : undefined"
                                                 :class="[
-                                                    route.path === item.to ? 'text-[var(--accent)]' : 'text-[var(--text-primary)]',
+                                                    item.to && route.path === item.to ? 'text-[var(--accent)]' : 'text-[var(--text-primary)]',
                                                     'block font-semibold',
                                                 ]"
                                                 @click="close()"
                                             >
                                                 {{ item.name }}
+                                                <ArrowTopRightOnSquareIcon
+                                                    v-if="item.href"
+                                                    class="ml-1 inline-block size-3.5 align-text-top text-[var(--text-muted)]"
+                                                    aria-hidden="true"
+                                                />
                                                 <span class="absolute inset-0" />
-                                            </RouterLink>
+                                            </component>
                                             <p class="mt-0.5 text-xs text-[var(--text-secondary)]">{{ item.description }}</p>
                                         </div>
                                     </div>
@@ -265,20 +284,29 @@ const ferramentas = computed(() => rotasFerramentas.map((r, i) => ({ ...r, ...po
                                         <ChevronDownIcon :class="[open ? 'rotate-180' : '', 'size-5 flex-none transition-transform']" aria-hidden="true" />
                                     </DisclosureButton>
                                     <DisclosurePanel class="mt-1 space-y-1">
-                                        <RouterLink
+                                        <component
+                                            :is="item.href ? 'a' : RouterLink"
                                             v-for="item in ferramentas"
-                                            :key="item.to"
-                                            :to="item.to"
+                                            :key="item.to || item.href"
+                                            :to="item.href ? undefined : item.to"
+                                            :href="item.href || undefined"
+                                            :target="item.href ? '_blank' : undefined"
+                                            :rel="item.href ? 'noopener noreferrer' : undefined"
                                             @click="mobileMenuOpen = false"
                                             :class="[
-                                                route.path === item.to
+                                                item.to && route.path === item.to
                                                     ? 'text-[var(--accent)] bg-[var(--bg-subtle)]'
                                                     : 'text-[var(--text-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--text-primary)]',
-                                                'block rounded-lg py-2 pr-3 pl-6 text-sm font-semibold transition-colors',
+                                                'flex items-center justify-between rounded-lg py-2 pr-3 pl-6 text-sm font-semibold transition-colors',
                                             ]"
                                         >
-                                            {{ item.name }}
-                                        </RouterLink>
+                                            <span>{{ item.name }}</span>
+                                            <ArrowTopRightOnSquareIcon
+                                                v-if="item.href"
+                                                class="size-3.5 shrink-0 text-[var(--text-muted)]"
+                                                aria-hidden="true"
+                                            />
+                                        </component>
                                     </DisclosurePanel>
                                 </Disclosure>
                             </div>

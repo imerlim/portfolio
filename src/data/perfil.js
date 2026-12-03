@@ -102,9 +102,18 @@ export const atuacao = {
 // Prints dos projetos ficam em public/storage/projetos/
 const imgProjeto = file => `${import.meta.env.BASE_URL}storage/projetos/${file}`;
 
-// Só portfolio-vue3 e desafio-btg-v2 exibem link de repositório; os demais (inclusive o sistema
-// de gestão de bar e eventos, que será comercializado) mostram apenas descrição e print.
+// Apenas projetos públicos selecionados (avista-ou-parcelado, portfolio-vue3 e desafio-btg-v2)
+// exibem link de repositório; os demais (inclusive o sistema de gestão de bar e eventos, que será
+// comercializado) mostram apenas descrição, demo quando houver e print.
 export const projetos = [
+    {
+        nome: 'À Vista ou Parcelado — Calculadora Financeira',
+        descricao: 'Calculadora financeira reativa que compara compras à vista e parceladas em tempo real. Extrai a taxa de juros embutida na parcela (RATE) — exibida ao mês e ao ano — e confronta com o custo de oportunidade do capital investido (FV) somado ao cashback editável do cartão, entregando veredito objetivo, cards de indicadores e tema claro/escuro.',
+        tags: ['Vue 3', 'TypeScript', 'Vite', 'CSS'],
+        repo: 'https://github.com/imerlim/avista-ou-parcelado',
+        demo: 'https://imerlim.github.io/avista-ou-parcelado/',
+        imagem: imgProjeto('avista-ou-parcelado.png'),
+    },
     {
         nome: 'Controle Financeiro — Gestão Pessoal',
         descricao: 'Aplicação web de controle financeiro pessoal. Centraliza receitas, despesas fixas e variáveis, faturas de cartões de crédito com edição em grade e parcelamento, agenda de lembretes, dashboard com gráficos próprios, visão anual com metas de investimento, exportação em CSV e importação de planilhas .xlsx.',
@@ -173,17 +182,31 @@ export const projetos = [
     },
 ];
 
-// Rotas existentes em src/router/index.js
+// Ferramentas internas (src/router/index.js) e calculadoras externas (GitHub Pages)
 export const ferramentas = [
     {
         nome: 'Calculadora de Margem de Lucro',
         descricao: 'Preço de venda a partir do custo, com margem sobre a venda ou sobre o custo.',
         to: '/calculadora-margem',
+        icone: 'margem',
     },
     {
         nome: 'Calculadora de Juros Compostos',
         descricao: 'Projeção do patrimônio com capital inicial, aportes mensais, taxa e prazo.',
         to: '/calculadora-juros-compostos',
+        icone: 'juros',
+    },
+    {
+        nome: 'Simulador Comprar ou Alugar',
+        descricao: 'Comparação mês a mês do patrimônio entre financiar um imóvel (SAC/Price) e alugar investindo a diferença.',
+        href: 'https://imerlim.github.io/simulador-comprar-ou-alugar/',
+        icone: 'imovel',
+    },
+    {
+        nome: 'À Vista ou Parcelado',
+        descricao: 'Comparação em tempo real entre pagar à vista ou parcelado, considerando juros embutidos, rendimento e cashback.',
+        href: 'https://imerlim.github.io/avista-ou-parcelado/',
+        icone: 'parcelado',
     },
 ];
 
