@@ -93,6 +93,14 @@ const imgProjeto = file => `${import.meta.env.BASE_URL}storage/projetos/${file}`
 
 export const projetos = [
     {
+        nome: 'Cash vs. Installments — Financial Calculator',
+        descricao: 'Reactive financial calculator that compares paying upfront versus in installments in real time. Extracts the implicit installment interest rate (RATE) — shown monthly and annually — and weighs it against the opportunity cost of invested capital (FV) plus editable card cashback, delivering a clear verdict, financial metric cards and light/dark theme.',
+        tags: ['Vue 3', 'TypeScript', 'Vite', 'CSS'],
+        repo: 'https://github.com/imerlim/avista-ou-parcelado',
+        demo: 'https://imerlim.github.io/avista-ou-parcelado/',
+        imagem: imgProjeto('avista-ou-parcelado.png'),
+    },
+    {
         nome: 'Personal Finance Control',
         descricao: 'Personal finance web application. Centralizes income, fixed and variable expenses, credit card statements with grid editing and installments, reminder schedule, dashboard with custom charts, annual view with investment goals, CSV export and .xlsx spreadsheet import.',
         tags: ['Laravel 13', 'Inertia.js', 'Vue 3', 'TypeScript', 'Tailwind CSS'],
@@ -166,11 +174,25 @@ export const ferramentas = [
         nome: 'Profit Margin Calculator',
         descricao: 'Selling price from cost, with margin on the sale price or on cost.',
         to: '/calculadora-margem',
+        icone: 'margem',
     },
     {
         nome: 'Compound Interest Calculator',
         descricao: 'Wealth projection with initial capital, monthly contributions, rate and term.',
         to: '/calculadora-juros-compostos',
+        icone: 'juros',
+    },
+    {
+        nome: 'Buy vs. Rent Simulator',
+        descricao: 'Month-by-month net worth comparison between financing a property (SAC/Price) and renting while investing the difference.',
+        href: 'https://imerlim.github.io/simulador-comprar-ou-alugar/',
+        icone: 'imovel',
+    },
+    {
+        nome: 'Cash vs. Installments',
+        descricao: 'Real-time comparison between paying upfront or in installments, weighing implicit interest, investment return and cashback.',
+        href: 'https://imerlim.github.io/avista-ou-parcelado/',
+        icone: 'parcelado',
     },
 ];
 
