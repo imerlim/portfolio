@@ -124,6 +124,7 @@ export const projetos = [
         nome: 'Simulador Comprar ou Alugar',
         descricao: 'Aplicação web interativa que compara, mês a mês, o patrimônio entre financiar um imóvel (SAC ou Price) e morar de aluguel investindo a diferença. Roda 100% no navegador, com gráficos nativos, múltiplos cenários, cálculo de pontos de equilíbrio e exportação para CSV.',
         tags: ['Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS'],
+        repo: 'https://github.com/imerlim/simulador-comprar-ou-alugar',
         demo: 'https://imerlim.github.io/simulador-comprar-ou-alugar/',
         imagem: imgProjeto('simulador-comprar-ou-alugar.jpg'),
     },

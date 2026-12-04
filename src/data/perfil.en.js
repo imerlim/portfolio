@@ -110,6 +110,7 @@ export const projetos = [
         nome: 'Buy vs. Rent Simulator',
         descricao: 'Interactive web application that compares, month by month, net worth between financing a property (SAC or Price) and renting while investing the difference. It runs 100% in the browser, with native charts, multiple scenarios, break-even calculation and CSV export.',
         tags: ['Vue 3', 'TypeScript', 'Vite', 'Tailwind CSS'],
+        repo: 'https://github.com/imerlim/simulador-comprar-ou-alugar',
         demo: 'https://imerlim.github.io/simulador-comprar-ou-alugar/',
         imagem: imgProjeto('simulador-comprar-ou-alugar.jpg'),
     },
