@@ -24,6 +24,7 @@ const filtros = computed(() => [
     { id: 'Vue', label: 'Vue' },
     { id: 'Laravel', label: 'Laravel' },
     { id: 'NestJS / React', label: 'NestJS / React' },
+    { id: 'Flutter', label: 'Flutter' },
 ]);
 
 const projetosFiltrados = computed(() => {
@@ -35,6 +36,7 @@ const projetosFiltrados = computed(() => {
         if (filtroAtivo.value === 'NestJS / React') {
             return tagsLower.some(tag => tag.includes('nestjs') || tag.includes('react'));
         }
+        if (filtroAtivo.value === 'Flutter') return tagsLower.some(tag => tag.includes('flutter'));
         return true;
     });
 });

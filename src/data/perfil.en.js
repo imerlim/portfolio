@@ -32,6 +32,7 @@ export const stack = [
         grupo: 'Front-end',
         itens: ['Vue.js 2/3', 'React', 'Inertia.js', 'TypeScript', 'Pinia', 'Vite', 'Tailwind CSS', 'Highcharts', 'FullCalendar'],
     },
+    { grupo: 'Mobile', itens: ['Flutter', 'Dart', 'Offline-first'] },
     { grupo: 'Integrations', itens: ['REST API', 'GraphQL', 'Webhooks', 'OAuth 2.0', 'HMAC-SHA256', 'XML (NFe)', 'Pix'] },
     { grupo: 'Animation & 3D', itens: ['GSAP', 'anime.js', 'Three.js', 'Swiper'] },
     { grupo: 'Tools', itens: ['Git', 'GitHub', 'GitLab', 'WSL'] },
@@ -104,6 +105,7 @@ export const projetos = [
         nome: 'Personal Finance Control',
         descricao: 'Personal finance web application. Centralizes income, fixed and variable expenses, credit card statements with grid editing and installments, reminder schedule, dashboard with custom charts, annual view with investment goals, CSV export and .xlsx spreadsheet import.',
         tags: ['Laravel 13', 'Inertia.js', 'Vue 3', 'TypeScript', 'Tailwind CSS'],
+        demo: 'https://controle-financeiro-imerlim.onrender.com/',
         imagem: imgProjeto('controle-financeiro.png'),
     },
     {
@@ -159,6 +161,7 @@ export const projetos = [
         nome: 'Bar & Events Management',
         descricao: 'Management dashboard built for bar and events operations, bringing together recipe-based drink pricing, supplies control, cost allocation on days with multiple events and consolidated financial indicators for decision-making.',
         tags: ['Laravel 12', 'Inertia.js', 'Vue 3', 'Tailwind CSS'],
+        demo: 'https://gestao-open-bar.onrender.com/',
         imagem: imgProjeto('gestao-bar-eventos.jpeg'),
     },
     {
@@ -166,6 +169,20 @@ export const projetos = [
         descricao: 'Electronic document management system with drag-and-drop uploads to a private cloud bucket. Each user can only access their own files, and viewing is done through temporary signed links (15 min). Includes per-user upload quotas, synchronized deletion between storage and database, and an architecture ready for AI-powered text extraction (OCR).',
         tags: ['Laravel 12', 'AWS S3', 'Inertia.js', 'Vue 3', 'Tailwind CSS'],
         imagem: imgProjeto('dms.png'),
+    },
+    {
+        nome: 'GymDuo Flutter — Mobile App for Paired Workouts',
+        descricao: 'Native mobile app for tracking workouts as a pair, with per-user profiles, workout plans (A1, B1…), per-exercise progress, load tracking and drag-and-drop reordering. Works offline, uses a dark UI and keeps the screen awake during training.',
+        tags: ['Flutter', 'Dart', 'Mobile', 'Offline-first'],
+        repo: 'https://github.com/imerlim/gym-duo-flutter',
+        imagem: imgProjeto('gymduo-flutter.jpg'),
+    },
+    {
+        nome: 'GymDuo Web — Paired Workout PWA',
+        descricao: 'Responsive web version of GymDuo, deployed on Vercel and used straight from the phone browser. Switch between users, create, edit, delete and reorder plan exercises, adjust loads and track workout progress, with a per-user dynamic theme.',
+        tags: ['Vue 3', 'JavaScript', 'Vite', 'PWA', 'Vercel'],
+        repo: 'https://github.com/imerlim/gym-duo',
+        imagem: imgProjeto('gymduo-web.jpg'),
     },
 ];
 

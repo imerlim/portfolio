@@ -40,6 +40,7 @@ export const stack = [
         grupo: 'Front-end',
         itens: ['Vue.js 2/3', 'React', 'Inertia.js', 'TypeScript', 'Pinia', 'Vite', 'Tailwind CSS', 'Highcharts', 'FullCalendar'],
     },
+    { grupo: 'Mobile', itens: ['Flutter', 'Dart', 'Offline-first'] },
     { grupo: 'Integrações', itens: ['API REST', 'GraphQL', 'Webhooks', 'OAuth 2.0', 'HMAC-SHA256', 'XML (NFe)', 'Pix'] },
     { grupo: 'Animação e 3D', itens: ['GSAP', 'anime.js', 'Three.js', 'Swiper'] },
     { grupo: 'Ferramentas', itens: ['Git', 'GitHub', 'GitLab', 'WSL'] },
@@ -118,6 +119,7 @@ export const projetos = [
         nome: 'Controle Financeiro — Gestão Pessoal',
         descricao: 'Aplicação web de controle financeiro pessoal. Centraliza receitas, despesas fixas e variáveis, faturas de cartões de crédito com edição em grade e parcelamento, agenda de lembretes, dashboard com gráficos próprios, visão anual com metas de investimento, exportação em CSV e importação de planilhas .xlsx.',
         tags: ['Laravel 13', 'Inertia.js', 'Vue 3', 'TypeScript', 'Tailwind CSS'],
+        demo: 'https://controle-financeiro-imerlim.onrender.com/',
         imagem: imgProjeto('controle-financeiro.png'),
     },
     {
@@ -173,6 +175,7 @@ export const projetos = [
         nome: 'Gestão de Bar & Eventos',
         descricao: 'Painel de gestão desenvolvido para operações de bar e eventos, reunindo precificação de drinks por ficha técnica, controle de insumos, rateio de custos em dias com múltiplos eventos e indicadores financeiros consolidados para tomada de decisão.',
         tags: ['Laravel 12', 'Inertia.js', 'Vue 3', 'Tailwind CSS'],
+        demo: 'https://gestao-open-bar.onrender.com/',
         imagem: imgProjeto('gestao-bar-eventos.jpeg'),
     },
     {
@@ -180,6 +183,20 @@ export const projetos = [
         descricao: 'Sistema de gestão eletrônica de documentos com upload drag-and-drop para bucket privado na nuvem. Cada usuário acessa apenas os próprios arquivos, e a visualização é feita por links temporários assinados (15 min). Inclui controle de cota de uploads por usuário, exclusão sincronizada entre storage e banco e arquitetura pronta para extração de texto (OCR) com IA.',
         tags: ['Laravel 12', 'AWS S3', 'Inertia.js', 'Vue 3', 'Tailwind CSS'],
         imagem: imgProjeto('dms.png'),
+    },
+    {
+        nome: 'GymDuo Flutter — App Mobile de Treino em Dupla',
+        descricao: 'Aplicativo mobile nativo para acompanhar treinos em dupla, com perfis por usuário, fichas de treino (A1, B1…), progresso por exercício, controle de carga e reordenação por arrastar e soltar. Funciona offline, com interface escura e mantém a tela ativa durante o treino.',
+        tags: ['Flutter', 'Dart', 'Mobile', 'Offline-first'],
+        repo: 'https://github.com/imerlim/gym-duo-flutter',
+        imagem: imgProjeto('gymduo-flutter.jpg'),
+    },
+    {
+        nome: 'GymDuo Web — PWA de Treino em Dupla',
+        descricao: 'Versão web responsiva do GymDuo, publicada na Vercel e usada direto no navegador do celular. Permite alternar entre usuários, criar, editar, excluir e reordenar exercícios das fichas, ajustar cargas e acompanhar o progresso do treino, com tema dinâmico por usuário.',
+        tags: ['Vue 3', 'JavaScript', 'Vite', 'PWA', 'Vercel'],
+        repo: 'https://github.com/imerlim/gym-duo',
+        imagem: imgProjeto('gymduo-web.jpg'),
     },
 ];
 
