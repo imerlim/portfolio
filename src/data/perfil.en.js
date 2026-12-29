@@ -182,6 +182,7 @@ export const projetos = [
         descricao: 'Responsive web version of GymDuo, deployed on Vercel and used straight from the phone browser. Switch between users, create, edit, delete and reorder plan exercises, adjust loads and track workout progress, with a per-user dynamic theme.',
         tags: ['Vue 3', 'JavaScript', 'Vite', 'PWA', 'Vercel'],
         repo: 'https://github.com/imerlim/gym-duo',
+        demo: 'https://gym-duo-imerlim.vercel.app/',
         imagem: imgProjeto('gymduo-web.jpg'),
     },
 ];

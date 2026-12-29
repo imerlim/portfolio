@@ -196,6 +196,7 @@ export const projetos = [
         descricao: 'Versão web responsiva do GymDuo, publicada na Vercel e usada direto no navegador do celular. Permite alternar entre usuários, criar, editar, excluir e reordenar exercícios das fichas, ajustar cargas e acompanhar o progresso do treino, com tema dinâmico por usuário.',
         tags: ['Vue 3', 'JavaScript', 'Vite', 'PWA', 'Vercel'],
         repo: 'https://github.com/imerlim/gym-duo',
+        demo: 'https://gym-duo-imerlim.vercel.app/',
         imagem: imgProjeto('gymduo-web.jpg'),
     },
 ];
